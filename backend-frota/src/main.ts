@@ -35,6 +35,9 @@ async function bootstrap() {
       credentials: true,
     });
 
+
+    
+
     // ========================
     // PREFIXO GLOBAL
     // ========================
